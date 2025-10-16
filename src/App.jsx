@@ -8,7 +8,7 @@ import Service from './component/Service'
 import About from './component/About'
 import Blog from './component/Blog'
 import Newslatter  from './component/Newslatter'
-import Footer from './component/footer'
+import Footer from './component/Footer'
 function App() {
   
   return (
